@@ -1,57 +1,33 @@
- 📊 Excel Sales Dashboard – Project_007
+# 📊 Excel Sales Executive Performance Dashboard
 
-Welcome to my Excel-based Sales Dashboard! 🚀  
-This project was built using advanced Excel features like **Pivot Tables**, **Macros**, and **VBA**.
+An interactive Excel dashboard to compare sales executives' performance across cities.
 
----
+![Dashboard](dashboard_007.jpeg)
 
-📁 Project Files
+## 🎯 Purpose
+To quickly show top sellers, low sellers and progress against targets.
 
-Project_007.xlsm → Fully functional Excel dashboard.
-dashboard_007.jpeg  → Screenshot preview of the dashboard.
+## ✨ Features
+- City filter for 8 cities, including Islamabad, Rawalpindi, Lahore and Karachi
+- Top 5 sales executives by total sales
+- Bottom 5 sales executives by total sales
+- Target hit % view
+- Away-from-target view
+- Checkboxes for switching dashboard views
+- Bar, pie and line charts
 
+## 🛠️ Tools
+Microsoft Excel, Pivot Tables, Pivot Charts, VBA macros
 
-
-## 📌 Features Covered
-
-- Dynamic Pivot Table summaries
-- Macro Automation
-- VBA scripting logic
-- Interactive Data Visualizations
-
-
-
-## 📸 Preview
-
-![Dashboard Preview](dashboard_007.jpeg)
-
----
-
-## 💡 How to Use
-
+## ▶️ How to Use
 1. Download `Project_007.xlsm`.
-2. Open in Excel (enable macros).
-3. Explore dashboard, pivot filters, and visual reports.
+2. Open it in desktop Excel.
+3. Enable macros only if you trust the file.
+4. Select a city and a dashboard view.
 
+## 📁 Files
+- `Project_007.xlsm`: the Excel dashboard
+- `dashboard_007.jpeg`: dashboard preview
 
-
-## 🧠 Practice Purpose
-
-Anyone interested in:
-- Excel automation
-- Dashboard design
-- Learning Pivot + Macros + VBA  
-Can download and practice.
-
----
-
-## 🔗 Download File
-
-👉 [Click here to download Excel file]([Click here to download Excel file](https://github.com/ahmer-007/Excel-Dashboard-Sales/raw/main/Project_007.xlsm)
-
-
----
-
-## 🤝 Connect
-
-Follow my learning journey on [LinkedIn](https://www.linkedin.com/in/ahmer-mehmood---oo7).
+## 👤 Author
+Ahmer Mehmood · [LinkedIn](https://www.linkedin.com/in/ahmermehmood680/) · [GitHub](https://github.com/ahmermehmood680)
